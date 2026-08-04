@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dynamic-semantic-benchmark"
+version = "0.1.0"
+description = "Dynamic semantic benchmark for Code LLMs under data contamination"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [{name = "Jingxin Wang"}]
+keywords = ["LLM4Code", "dynamic benchmarking", "software engineering", "trustworthy AI"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["dyn_sem_bench*"]
+
