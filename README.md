@@ -2,7 +2,7 @@
 
 This repository is a compact research prototype for contamination-resistant Code LLM evaluation.
 
-It is motivated by Prof. Simin Chen's work on LLMs for Code and Software Engineering, especially dynamic benchmarking under data contamination, automated programming-problem generation, and code semantic reasoning.
+The work is about LLMs for Code and Software Engineering, especially dynamic benchmarking under data contamination, automated programming-problem generation, and code semantic reasoning.
 
 ## Research Question
 
